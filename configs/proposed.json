@@ -1,0 +1,15 @@
+{
+  "condition_rank": 8,
+  "condition_seed": 20261009,
+  "condition_consistency_weight": 2.0,
+  "auxiliary_weight": 0.1,
+  "micro_batch_size": 16,
+  "alignment_pairs": "deterministic_predicted",
+  "context_inference": "block_entropy",
+  "condition_consistency": "unit_norm_squared",
+  "task_ca_weight": 1.0,
+  "contrastive_weight": 0.1,
+  "contrastive_temperature": 0.1,
+  "prototype_init_tasks": "incremental",
+  "tail_average_epochs": 5
+}
